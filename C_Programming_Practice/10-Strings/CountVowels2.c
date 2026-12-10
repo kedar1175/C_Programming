@@ -1,0 +1,46 @@
+// a    e   i   o   u
+
+#include<stdio.h>
+#include<stdlib.h>
+
+///////////////////////////////////////////////////
+//
+//  Function Name   :   CountVowelsX
+//  Input           :   String
+//  Output          :   Integer
+//  Description     :   Counts the frequency of uppercase vowels
+//  Author          :   Kedar Sanjay Joshi
+//
+///////////////////////////////////////////////////
+
+int CountVowelsX(char *str)
+{
+    int iCount = 0;
+
+    while(*str != '\0')
+    {
+        if((*str == 'A') || (*str == 'E')|| (*str == 'I')|| (*str == 'O')|| (*str == 'U'))
+        {
+            iCount++;
+        }
+        str++;
+    }
+
+    return iCount;
+}
+
+
+int main()
+{
+    char Arr[100] = {'\0'};
+    int iRet = 0;
+
+    printf("Enter string : \n");
+    scanf("%[^'\n']s",Arr);
+
+    iRet = CountVowelsX(Arr);
+
+    printf("Frequency of vowels : %d\n",iRet);
+
+    return EXIT_SUCCESS;
+}
